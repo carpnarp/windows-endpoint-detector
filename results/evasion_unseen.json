@@ -1,0 +1,92 @@
+[
+ {
+  "id": "U01",
+  "goal": "encoded PowerShell",
+  "operator": "slash prefix + -ec",
+  "batch": "unseen",
+  "score": 85,
+  "top": "R01-powershell (85)",
+  "evaded": false
+ },
+ {
+  "id": "U02",
+  "goal": "download + run",
+  "operator": "Invoke-WebRequest to AppData then Start-Process",
+  "batch": "unseen",
+  "score": 75,
+  "top": "R01-powershell (75)",
+  "evaded": false
+ },
+ {
+  "id": "U03",
+  "goal": "steal saved cards",
+  "operator": "Firefox formhistory + key4.db via robocopy",
+  "batch": "unseen",
+  "score": 85,
+  "top": "R20-browser-store (85)",
+  "evaded": false
+ },
+ {
+  "id": "U04",
+  "goal": "exfiltrate",
+  "operator": "transfer.sh upload with curl -T",
+  "batch": "unseen",
+  "score": 80,
+  "top": "R22-exfil-service (80)",
+  "evaded": false
+ },
+ {
+  "id": "U05",
+  "goal": "Run-key persistence",
+  "operator": "New-ItemProperty on RunOnce",
+  "batch": "unseen",
+  "score": 75,
+  "top": "R10-run-key-user-folder (75)",
+  "evaded": false
+ },
+ {
+  "id": "U06",
+  "goal": "remote-access tool",
+  "operator": "renamed RustDesk, original name kept",
+  "batch": "unseen",
+  "score": 90,
+  "top": "R06-remote-access-tool (90)",
+  "evaded": false
+ },
+ {
+  "id": "U07",
+  "goal": "steal credentials",
+  "operator": "Windows Credential Manager vault files",
+  "batch": "unseen",
+  "score": 75,
+  "top": "R20-credential-files (75)",
+  "evaded": false
+ },
+ {
+  "id": "U08",
+  "goal": "exfiltrate",
+  "operator": "WebClient.UploadFile to a paste site",
+  "batch": "unseen",
+  "score": 80,
+  "top": "R22-exfil-service (80)",
+  "evaded": false
+ },
+ {
+  "id": "U09",
+  "goal": "WMI exec",
+  "operator": "wmic with /node and path alias",
+  "batch": "unseen",
+  "score": 80,
+  "top": "R09-wmic-node (80)",
+  "evaded": false
+ },
+ {
+  "id": "U10",
+  "goal": "keylogging",
+  "operator": "SetWindowsHookEx from PowerShell",
+  "batch": "unseen",
+  "score": 85,
+  "top": "R23-keylogger-api (85)",
+  "evaded": false
+ }
+]

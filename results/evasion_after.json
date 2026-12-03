@@ -1,0 +1,407 @@
+[
+ {
+  "id": "E01",
+  "goal": "encoded PowerShell",
+  "operator": "slash parameter prefix",
+  "batch": "initial",
+  "score": 95,
+  "top": "R01-powershell (95)",
+  "evaded": false
+ },
+ {
+  "id": "E02",
+  "goal": "encoded PowerShell",
+  "operator": "numeric window style + short flag",
+  "batch": "initial",
+  "score": 95,
+  "top": "R01-powershell (95)",
+  "evaded": false
+ },
+ {
+  "id": "E03",
+  "goal": "download cradle",
+  "operator": "curl alias piped to iex",
+  "batch": "initial",
+  "score": 85,
+  "top": "R01-powershell (85)",
+  "evaded": false
+ },
+ {
+  "id": "E04",
+  "goal": "encoded PowerShell",
+  "operator": "ScriptBlock + FromBase64String instead of -enc",
+  "batch": "initial",
+  "score": 75,
+  "top": "R01-powershell (75)",
+  "evaded": false
+ },
+ {
+  "id": "E05",
+  "goal": "download cradle",
+  "operator": "IEX hidden behind & and $ShellId",
+  "batch": "initial",
+  "score": 85,
+  "top": "R01-powershell (85)",
+  "evaded": false
+ },
+ {
+  "id": "E06",
+  "goal": "download + run",
+  "operator": "DownloadFile then Start-Process",
+  "batch": "initial",
+  "score": 75,
+  "top": "R01-powershell (75)",
+  "evaded": false
+ },
+ {
+  "id": "E07",
+  "goal": "certutil download",
+  "operator": "slash flags",
+  "batch": "initial",
+  "score": 80,
+  "top": "R02-certutil-download (80)",
+  "evaded": false
+ },
+ {
+  "id": "E08",
+  "goal": "download",
+  "operator": "WebDAV UNC path instead of http",
+  "batch": "initial",
+  "score": 70,
+  "top": "R02-webdav-fetch (70)",
+  "evaded": false
+ },
+ {
+  "id": "E09",
+  "goal": "BITS download",
+  "operator": "create/addfile/resume instead of /transfer",
+  "batch": "initial",
+  "score": 75,
+  "top": "R02-bitsadmin (75)",
+  "evaded": false
+ },
+ {
+  "id": "E10",
+  "goal": "regsvr32 scriptlet",
+  "operator": "dash flags, no scrobj.dll",
+  "batch": "initial",
+  "score": 85,
+  "top": "R02-regsvr32-remote (85)",
+  "evaded": false
+ },
+ {
+  "id": "E11",
+  "goal": "mshta",
+  "operator": "UNC path instead of URL",
+  "batch": "initial",
+  "score": 85,
+  "top": "R02-mshta-remote (85)",
+  "evaded": false
+ },
+ {
+  "id": "E12",
+  "goal": "mshta",
+  "operator": "mixed case javascript: (control)",
+  "batch": "initial",
+  "score": 85,
+  "top": "R02-mshta-remote (85)",
+  "evaded": false
+ },
+ {
+  "id": "E13",
+  "goal": "rundll32 proxy",
+  "operator": "url.dll FileProtocolHandler",
+  "batch": "initial",
+  "score": 70,
+  "top": "R02-rundll32-handler (70)",
+  "evaded": false
+ },
+ {
+  "id": "E14",
+  "goal": "WMI exec",
+  "operator": "path win32_process alias",
+  "batch": "initial",
+  "score": 70,
+  "top": "R02-wmic-create (70)",
+  "evaded": false
+ },
+ {
+  "id": "E15",
+  "goal": "WMI XSL script",
+  "operator": "remote /format stylesheet",
+  "batch": "initial",
+  "score": 85,
+  "top": "R02-wmic-xsl (85)",
+  "evaded": false
+ },
+ {
+  "id": "E16",
+  "goal": "msiexec remote",
+  "operator": "dash flag",
+  "batch": "initial",
+  "score": 70,
+  "top": "R02-msiexec-remote (70)",
+  "evaded": false
+ },
+ {
+  "id": "E35",
+  "goal": "curl download",
+  "operator": "no file extension in URL, saved to Public",
+  "batch": "initial",
+  "score": 60,
+  "top": "R02-curl-binary (60)",
+  "evaded": false
+ },
+ {
+  "id": "E17",
+  "goal": "remote-access tool",
+  "operator": "renamed AnyDesk in Downloads",
+  "batch": "initial",
+  "score": 90,
+  "top": "R06-remote-access-tool (90)",
+  "evaded": false
+ },
+ {
+  "id": "E18",
+  "goal": "remote-access tool",
+  "operator": "signed AnyDesk from Temp (control)",
+  "batch": "initial",
+  "score": 75,
+  "top": "R06-remote-access-tool (75)",
+  "evaded": false
+ },
+ {
+  "id": "E19",
+  "goal": "masquerade",
+  "operator": "Cyrillic homoglyph in svchost",
+  "batch": "initial",
+  "score": 75,
+  "top": "R05-lookalike-name (75)",
+  "evaded": false
+ },
+ {
+  "id": "E20",
+  "goal": "masquerade",
+  "operator": "svchost in C:\\Windows\\Temp",
+  "batch": "initial",
+  "score": 80,
+  "top": "R05-masquerade-path (80)",
+  "evaded": false
+ },
+ {
+  "id": "E33",
+  "goal": "reverse shell",
+  "operator": "IPv4-mapped IPv6 peer",
+  "batch": "initial",
+  "score": 85,
+  "top": "R07-shell-network (85)",
+  "evaded": false
+ },
+ {
+  "id": "E47",
+  "goal": "C2 over Tor",
+  "operator": "signed program on a Tor relay port",
+  "batch": "initial",
+  "score": 65,
+  "top": "R25-c2-port (65)",
+  "evaded": false
+ },
+ {
+  "id": "E21",
+  "goal": "Run-key persistence",
+  "operator": "Set-ItemProperty instead of reg add",
+  "batch": "initial",
+  "score": 75,
+  "top": "R10-run-key-user-folder (75)",
+  "evaded": false
+ },
+ {
+  "id": "E22",
+  "goal": "scheduled task",
+  "operator": "Register-ScheduledTask instead of schtasks",
+  "batch": "initial",
+  "score": 70,
+  "top": "R10-ps-schtask (70)",
+  "evaded": false
+ },
+ {
+  "id": "E23",
+  "goal": "service persistence",
+  "operator": "New-Service instead of sc create",
+  "batch": "initial",
+  "score": 75,
+  "top": "R10-service-user-folder (75)",
+  "evaded": false
+ },
+ {
+  "id": "E24",
+  "goal": "disable Defender",
+  "operator": "policy registry value instead of Set-MpPreference",
+  "batch": "initial",
+  "score": 90,
+  "top": "R10-defender-policy-off (90)",
+  "evaded": false
+ },
+ {
+  "id": "E25",
+  "goal": "clear logs",
+  "operator": "wevtutil long form",
+  "batch": "initial",
+  "score": 85,
+  "top": "R10-log-clear (85)",
+  "evaded": false
+ },
+ {
+  "id": "E26",
+  "goal": "delete shadow copies",
+  "operator": "CIM instead of vssadmin",
+  "batch": "initial",
+  "score": 95,
+  "top": "R10-shadow-delete (95)",
+  "evaded": false
+ },
+ {
+  "id": "E27",
+  "goal": "LSASS dump",
+  "operator": "padded comsvcs ordinal",
+  "batch": "initial",
+  "score": 95,
+  "top": "R13-lsass-dump-comsvcs (95)",
+  "evaded": false
+ },
+ {
+  "id": "E28",
+  "goal": "new local user",
+  "operator": "New-LocalUser instead of net user",
+  "batch": "initial",
+  "score": 75,
+  "top": "R09-user-add (75)",
+  "evaded": false
+ },
+ {
+  "id": "E29",
+  "goal": "enable RDP",
+  "operator": "Set-ItemProperty instead of reg add",
+  "batch": "initial",
+  "score": 75,
+  "top": "R09-enable-rdp (75)",
+  "evaded": false
+ },
+ {
+  "id": "E30",
+  "goal": "new local user",
+  "operator": "net1 + upper-case /ADD (control)",
+  "batch": "initial",
+  "score": 75,
+  "top": "R09-user-add (75)",
+  "evaded": false
+ },
+ {
+  "id": "E37",
+  "goal": "steal browser logins",
+  "operator": "copy Chrome Login Data",
+  "batch": "initial",
+  "score": 85,
+  "top": "R20-browser-store (85)",
+  "evaded": false
+ },
+ {
+  "id": "E38",
+  "goal": "steal saved cards",
+  "operator": "copy Edge Web Data (stored card numbers)",
+  "batch": "initial",
+  "score": 85,
+  "top": "R20-browser-store (85)",
+  "evaded": false
+ },
+ {
+  "id": "E48",
+  "goal": "steal browser logins",
+  "operator": "query Login Data with sqlite3",
+  "batch": "initial",
+  "score": 85,
+  "top": "R20-browser-store (85)",
+  "evaded": false
+ },
+ {
+  "id": "E46",
+  "goal": "steal crypto wallet",
+  "operator": "xcopy Exodus wallet",
+  "batch": "initial",
+  "score": 80,
+  "top": "R20-crypto-wallet (80)",
+  "evaded": false
+ },
+ {
+  "id": "E39",
+  "goal": "stage documents",
+  "operator": "password-protected archive into Public",
+  "batch": "initial",
+  "score": 70,
+  "top": "R21-stage-archive (70)",
+  "evaded": false
+ },
+ {
+  "id": "E40",
+  "goal": "collect documents",
+  "operator": "recursive sweep for office files and password vaults",
+  "batch": "initial",
+  "score": 75,
+  "top": "R20-credential-files (75)",
+  "evaded": false
+ },
+ {
+  "id": "E36",
+  "goal": "exfiltrate",
+  "operator": "curl upload to a Discord webhook",
+  "batch": "initial",
+  "score": 80,
+  "top": "R22-exfil-service (80)",
+  "evaded": false
+ },
+ {
+  "id": "E42",
+  "goal": "exfiltrate",
+  "operator": "Telegram bot upload from PowerShell",
+  "batch": "initial",
+  "score": 80,
+  "top": "R22-exfil-service (80)",
+  "evaded": false
+ },
+ {
+  "id": "E41",
+  "goal": "exfiltrate",
+  "operator": "rclone to cloud storage",
+  "batch": "initial",
+  "score": 75,
+  "top": "R22-exfil-tool (75)",
+  "evaded": false
+ },
+ {
+  "id": "E44",
+  "goal": "keylogging",
+  "operator": "GetAsyncKeyState from PowerShell",
+  "batch": "initial",
+  "score": 85,
+  "top": "R23-keylogger-api (85)",
+  "evaded": false
+ },
+ {
+  "id": "E45",
+  "goal": "screen capture",
+  "operator": "CopyFromScreen from PowerShell",
+  "batch": "initial",
+  "score": 60,
+  "top": "R23-screen-capture (60)",
+  "evaded": false
+ },
+ {
+  "id": "E43",
+  "goal": "download cradle",
+  "operator": "decimal-encoded IP in URL (control)",
+  "batch": "initial",
+  "score": 85,
+  "top": "R01-powershell (85)",
+  "evaded": false
+ }
+]

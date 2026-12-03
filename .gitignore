@@ -1,0 +1,13 @@
+# Live-machine output contains usernames, file paths and installed software. Never commit it.
+results/snapshot.json
+results/scan.json
+results/downloads.json
+results/datascan.json
+results/audit.json
+results/watch.json
+results/harden-recommendations.ps1
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+*.env

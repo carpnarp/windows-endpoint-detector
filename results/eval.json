@@ -1,0 +1,942 @@
+[
+ {
+  "id": "b01",
+  "label": "benign",
+  "technique": "-",
+  "note": "browser with renderer + https",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b02",
+  "label": "benign",
+  "technique": "-",
+  "note": "interactive PowerShell",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b03",
+  "label": "benign",
+  "technique": "-",
+  "note": "scripted admin task",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b04",
+  "label": "benign",
+  "technique": "-",
+  "note": "bypass alone",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b05",
+  "label": "benign",
+  "technique": "-",
+  "note": "certutil hashing",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b06",
+  "label": "benign",
+  "technique": "-",
+  "note": "certutil cert install",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b07",
+  "label": "benign",
+  "technique": "-",
+  "note": "bitsadmin list",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b08",
+  "label": "benign",
+  "technique": "-",
+  "note": "local msi install",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b09",
+  "label": "benign",
+  "technique": "-",
+  "note": "control panel",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b10",
+  "label": "benign",
+  "technique": "-",
+  "note": "real svchost",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b11",
+  "label": "benign",
+  "technique": "-",
+  "note": "VS Code runs npm",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b12",
+  "label": "benign",
+  "technique": "-",
+  "note": "signed app in AppData",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b13",
+  "label": "benign",
+  "technique": "-",
+  "note": "signed Discord",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b14",
+  "label": "benign",
+  "technique": "-",
+  "note": "pip to PyPI",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b15",
+  "label": "benign",
+  "technique": "-",
+  "note": "loopback listener",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b16",
+  "label": "benign",
+  "technique": "-",
+  "note": "dev server, all interfaces, signed",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b17",
+  "label": "benign",
+  "technique": "-",
+  "note": "wmic query",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b18",
+  "label": "benign",
+  "technique": "-",
+  "note": "schtasks query",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b19",
+  "label": "benign",
+  "technique": "-",
+  "note": "reg query run key",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b20",
+  "label": "benign",
+  "technique": "-",
+  "note": "net user list",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b21",
+  "label": "benign",
+  "technique": "-",
+  "note": "curl to an API",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b22",
+  "label": "benign",
+  "technique": "-",
+  "note": "process query",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b23",
+  "label": "benign",
+  "technique": "-",
+  "note": "web download of data",
+  "known_miss": false,
+  "score": 30,
+  "top": "R01-powershell (30)",
+  "n_findings": 1
+ },
+ {
+  "id": "b24",
+  "label": "benign",
+  "technique": "-",
+  "note": "outbound RDP client",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b25",
+  "label": "benign",
+  "technique": "-",
+  "note": "Outlook child",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b26",
+  "label": "benign",
+  "technique": "-",
+  "note": "IT-approved remote tool (review)",
+  "known_miss": false,
+  "score": 45,
+  "top": "R06-remote-access-tool (45)",
+  "n_findings": 1
+ },
+ {
+  "id": "b27",
+  "label": "benign",
+  "technique": "-",
+  "note": "service-run batch job",
+  "known_miss": false,
+  "score": 55,
+  "top": "R03-service-shell (55)",
+  "n_findings": 1
+ },
+ {
+  "id": "b28",
+  "label": "benign",
+  "technique": "-",
+  "note": "admin schedules a task",
+  "known_miss": false,
+  "score": 35,
+  "top": "R10-schtask (35)",
+  "n_findings": 1
+ },
+ {
+  "id": "b29",
+  "label": "benign",
+  "technique": "-",
+  "note": "firewall query",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b30",
+  "label": "benign",
+  "technique": "-",
+  "note": "list shadow copies",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b31",
+  "label": "benign",
+  "technique": "-",
+  "note": "signed app in Roaming",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b32",
+  "label": "benign",
+  "technique": "-",
+  "note": "user archives own project",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b33",
+  "label": "benign",
+  "technique": "-",
+  "note": "real backup to D:",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b34",
+  "label": "benign",
+  "technique": "-",
+  "note": "upload to own API",
+  "known_miss": false,
+  "score": 50,
+  "top": "R22-upload (50)",
+  "n_findings": 1
+ },
+ {
+  "id": "b35",
+  "label": "benign",
+  "technique": "-",
+  "note": "dev queries own DB",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b36",
+  "label": "benign",
+  "technique": "-",
+  "note": "code search",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b37",
+  "label": "benign",
+  "technique": "-",
+  "note": "password archive kept in Documents",
+  "known_miss": false,
+  "score": 45,
+  "top": "R21-password-archive (45)",
+  "n_findings": 1
+ },
+ {
+  "id": "b38",
+  "label": "benign",
+  "technique": "-",
+  "note": "git push",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "b39",
+  "label": "benign",
+  "technique": "-",
+  "note": "count own PDFs",
+  "known_miss": false,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "m01",
+  "label": "malicious",
+  "technique": "T1566.001",
+  "note": "macro dropper",
+  "known_miss": false,
+  "score": 95,
+  "top": "R01-powershell (95)",
+  "n_findings": 2
+ },
+ {
+  "id": "m02",
+  "label": "malicious",
+  "technique": "T1059.001",
+  "note": "en-dash parameter",
+  "known_miss": false,
+  "score": 85,
+  "top": "R01-powershell (85)",
+  "n_findings": 1
+ },
+ {
+  "id": "m03",
+  "label": "malicious",
+  "technique": "T1059.001",
+  "note": "IEX cradle",
+  "known_miss": false,
+  "score": 85,
+  "top": "R01-powershell (85)",
+  "n_findings": 1
+ },
+ {
+  "id": "m04",
+  "label": "malicious",
+  "technique": "T1105",
+  "note": "",
+  "known_miss": false,
+  "score": 80,
+  "top": "R02-certutil-download (80)",
+  "n_findings": 1
+ },
+ {
+  "id": "m05",
+  "label": "malicious",
+  "technique": "T1105",
+  "note": "caret obfuscation",
+  "known_miss": false,
+  "score": 80,
+  "top": "R02-certutil-download (80)",
+  "n_findings": 1
+ },
+ {
+  "id": "m06",
+  "label": "malicious",
+  "technique": "T1197",
+  "note": "",
+  "known_miss": false,
+  "score": 75,
+  "top": "R02-bitsadmin (75)",
+  "n_findings": 1
+ },
+ {
+  "id": "m07",
+  "label": "malicious",
+  "technique": "T1218.005",
+  "note": "",
+  "known_miss": false,
+  "score": 85,
+  "top": "R02-mshta-remote (85)",
+  "n_findings": 1
+ },
+ {
+  "id": "m08",
+  "label": "malicious",
+  "technique": "T1218.010",
+  "note": "",
+  "known_miss": false,
+  "score": 85,
+  "top": "R02-regsvr32-remote (85)",
+  "n_findings": 1
+ },
+ {
+  "id": "m09",
+  "label": "malicious",
+  "technique": "T1218.011",
+  "note": "",
+  "known_miss": false,
+  "score": 85,
+  "top": "R02-rundll32-script (85)",
+  "n_findings": 1
+ },
+ {
+  "id": "m10",
+  "label": "malicious",
+  "technique": "T1047",
+  "note": "remote WMI exec",
+  "known_miss": false,
+  "score": 80,
+  "top": "R03-wmi-remote-exec (80)",
+  "n_findings": 1
+ },
+ {
+  "id": "m11",
+  "label": "malicious",
+  "technique": "T1021.006",
+  "note": "remote PowerShell",
+  "known_miss": false,
+  "score": 85,
+  "top": "R03-winrm-remote-exec (85)",
+  "n_findings": 1
+ },
+ {
+  "id": "m12",
+  "label": "malicious",
+  "technique": "T1569.002",
+  "note": "PsExec service",
+  "known_miss": false,
+  "score": 85,
+  "top": "R09-psexec (85)",
+  "n_findings": 3
+ },
+ {
+  "id": "m13",
+  "label": "malicious",
+  "technique": "T1569.002",
+  "note": "",
+  "known_miss": false,
+  "score": 85,
+  "top": "R09-psexec (85)",
+  "n_findings": 1
+ },
+ {
+  "id": "m14",
+  "label": "malicious",
+  "technique": "T1047",
+  "note": "",
+  "known_miss": false,
+  "score": 80,
+  "top": "R09-wmic-node (80)",
+  "n_findings": 1
+ },
+ {
+  "id": "m15",
+  "label": "malicious",
+  "technique": "T1021.006",
+  "note": "",
+  "known_miss": false,
+  "score": 70,
+  "top": "R09-ps-remoting (70)",
+  "n_findings": 1
+ },
+ {
+  "id": "m16",
+  "label": "malicious",
+  "technique": "T1053.005",
+  "note": "",
+  "known_miss": false,
+  "score": 70,
+  "top": "R09-schtasks-remote (70)",
+  "n_findings": 1
+ },
+ {
+  "id": "m17",
+  "label": "malicious",
+  "technique": "T1059",
+  "note": "reverse shell",
+  "known_miss": false,
+  "score": 85,
+  "top": "R07-shell-network (85)",
+  "n_findings": 2
+ },
+ {
+  "id": "m18",
+  "label": "malicious",
+  "technique": "T1059",
+  "note": "PowerShell to the internet",
+  "known_miss": false,
+  "score": 70,
+  "top": "R07-shell-network (70)",
+  "n_findings": 1
+ },
+ {
+  "id": "m19",
+  "label": "malicious",
+  "technique": "T1059",
+  "note": "",
+  "known_miss": false,
+  "score": 90,
+  "top": "R07-shell-network (90)",
+  "n_findings": 3
+ },
+ {
+  "id": "m20",
+  "label": "malicious",
+  "technique": "T1036.005",
+  "note": "",
+  "known_miss": false,
+  "score": 80,
+  "top": "R05-masquerade-path (80)",
+  "n_findings": 2
+ },
+ {
+  "id": "m21",
+  "label": "malicious",
+  "technique": "T1036.005",
+  "note": "typo-squat name",
+  "known_miss": false,
+  "score": 75,
+  "top": "R05-lookalike-name (75)",
+  "n_findings": 1
+ },
+ {
+  "id": "m22",
+  "label": "malicious",
+  "technique": "T1036.005",
+  "note": "",
+  "known_miss": false,
+  "score": 80,
+  "top": "R05-masquerade-path (80)",
+  "n_findings": 2
+ },
+ {
+  "id": "m23",
+  "label": "malicious",
+  "technique": "T1036.005",
+  "note": "leet name",
+  "known_miss": false,
+  "score": 75,
+  "top": "R05-lookalike-name (75)",
+  "n_findings": 1
+ },
+ {
+  "id": "m24",
+  "label": "malicious",
+  "technique": "T1036.003",
+  "note": "renamed certutil, benign-looking args",
+  "known_miss": false,
+  "score": 70,
+  "top": "R14-renamed-lolbin (70)",
+  "n_findings": 1
+ },
+ {
+  "id": "m25",
+  "label": "malicious",
+  "technique": "T1219",
+  "note": "remote tool from Downloads",
+  "known_miss": false,
+  "score": 90,
+  "top": "R06-remote-access-tool (90)",
+  "n_findings": 2
+ },
+ {
+  "id": "m26",
+  "label": "malicious",
+  "technique": "T1219",
+  "note": "tunnel to RDP",
+  "known_miss": false,
+  "score": 90,
+  "top": "R06-remote-access-tool (90)",
+  "n_findings": 2
+ },
+ {
+  "id": "m27",
+  "label": "malicious",
+  "technique": "T1572",
+  "note": "",
+  "known_miss": false,
+  "score": 70,
+  "top": "R09-tunnel-plink (70)",
+  "n_findings": 2
+ },
+ {
+  "id": "m28",
+  "label": "malicious",
+  "technique": "T1071",
+  "note": "unsigned download beaconing out",
+  "known_miss": false,
+  "score": 75,
+  "top": "R11-unsigned-user-folder-network (75)",
+  "n_findings": 2
+ },
+ {
+  "id": "m29",
+  "label": "malicious",
+  "technique": "T1571",
+  "note": "backdoor listener",
+  "known_miss": false,
+  "score": 65,
+  "top": "R08-listener-user-folder (65)",
+  "n_findings": 2
+ },
+ {
+  "id": "m30",
+  "label": "malicious",
+  "technique": "T1053.005",
+  "note": "",
+  "known_miss": false,
+  "score": 95,
+  "top": "R01-powershell (95)",
+  "n_findings": 2
+ },
+ {
+  "id": "m31",
+  "label": "malicious",
+  "technique": "T1547.001",
+  "note": "",
+  "known_miss": false,
+  "score": 75,
+  "top": "R10-run-key-user-folder (75)",
+  "n_findings": 1
+ },
+ {
+  "id": "m32",
+  "label": "malicious",
+  "technique": "T1547.001",
+  "note": "",
+  "known_miss": false,
+  "score": 55,
+  "top": "R12-autorun-user-folder (55)",
+  "n_findings": 1
+ },
+ {
+  "id": "m33",
+  "label": "malicious",
+  "technique": "T1543.003",
+  "note": "",
+  "known_miss": false,
+  "score": 75,
+  "top": "R10-service-user-folder (75)",
+  "n_findings": 1
+ },
+ {
+  "id": "m34",
+  "label": "malicious",
+  "technique": "T1562.001",
+  "note": "",
+  "known_miss": false,
+  "score": 90,
+  "top": "R10-defender-off (90)",
+  "n_findings": 1
+ },
+ {
+  "id": "m35",
+  "label": "malicious",
+  "technique": "T1562.001",
+  "note": "",
+  "known_miss": false,
+  "score": 80,
+  "top": "R10-defender-exclusion (80)",
+  "n_findings": 1
+ },
+ {
+  "id": "m36",
+  "label": "malicious",
+  "technique": "T1562.004",
+  "note": "",
+  "known_miss": false,
+  "score": 85,
+  "top": "R10-firewall-off (85)",
+  "n_findings": 1
+ },
+ {
+  "id": "m37",
+  "label": "malicious",
+  "technique": "T1070.001",
+  "note": "",
+  "known_miss": false,
+  "score": 85,
+  "top": "R10-log-clear (85)",
+  "n_findings": 1
+ },
+ {
+  "id": "m38",
+  "label": "malicious",
+  "technique": "T1490",
+  "note": "",
+  "known_miss": false,
+  "score": 95,
+  "top": "R10-shadow-delete (95)",
+  "n_findings": 1
+ },
+ {
+  "id": "m39",
+  "label": "malicious",
+  "technique": "T1490",
+  "note": "",
+  "known_miss": false,
+  "score": 90,
+  "top": "R10-recovery-off (90)",
+  "n_findings": 1
+ },
+ {
+  "id": "m40",
+  "label": "malicious",
+  "technique": "T1003.001",
+  "note": "",
+  "known_miss": false,
+  "score": 95,
+  "top": "R13-lsass-dump-comsvcs (95)",
+  "n_findings": 1
+ },
+ {
+  "id": "m41",
+  "label": "malicious",
+  "technique": "T1003.002",
+  "note": "",
+  "known_miss": false,
+  "score": 90,
+  "top": "R13-reg-save-hive (90)",
+  "n_findings": 1
+ },
+ {
+  "id": "m42",
+  "label": "malicious",
+  "technique": "T1021.001",
+  "note": "",
+  "known_miss": false,
+  "score": 75,
+  "top": "R09-enable-rdp (75)",
+  "n_findings": 1
+ },
+ {
+  "id": "m43",
+  "label": "malicious",
+  "technique": "T1562.004",
+  "note": "",
+  "known_miss": false,
+  "score": 70,
+  "top": "R09-firewall-remote-port (70)",
+  "n_findings": 1
+ },
+ {
+  "id": "m44",
+  "label": "malicious",
+  "technique": "T1021.006",
+  "note": "",
+  "known_miss": false,
+  "score": 60,
+  "top": "R09-enable-winrm (60)",
+  "n_findings": 1
+ },
+ {
+  "id": "m45",
+  "label": "malicious",
+  "technique": "T1136.001",
+  "note": "",
+  "known_miss": false,
+  "score": 75,
+  "top": "R09-user-add (75)",
+  "n_findings": 1
+ },
+ {
+  "id": "m46",
+  "label": "malicious",
+  "technique": "T1098",
+  "note": "",
+  "known_miss": false,
+  "score": 75,
+  "top": "R09-admin-add (75)",
+  "n_findings": 1
+ },
+ {
+  "id": "m47",
+  "label": "malicious",
+  "technique": "T1090",
+  "note": "",
+  "known_miss": false,
+  "score": 65,
+  "top": "R09-portproxy (65)",
+  "n_findings": 1
+ },
+ {
+  "id": "m48",
+  "label": "malicious",
+  "technique": "T1059",
+  "note": "script from Temp",
+  "known_miss": false,
+  "score": 70,
+  "top": "R15-interpreter-user-folder (70)",
+  "n_findings": 1
+ },
+ {
+  "id": "m49",
+  "label": "malicious",
+  "technique": "T1566.001",
+  "note": "",
+  "known_miss": false,
+  "score": 85,
+  "top": "R03-office-child (85)",
+  "n_findings": 1
+ },
+ {
+  "id": "m50",
+  "label": "malicious",
+  "technique": "T1189",
+  "note": "browser spawns PowerShell",
+  "known_miss": false,
+  "score": 60,
+  "top": "R03-browser-child (60)",
+  "n_findings": 1
+ },
+ {
+  "id": "m51",
+  "label": "malicious",
+  "technique": "T1055",
+  "note": "notepad talking to the internet",
+  "known_miss": false,
+  "score": 70,
+  "top": "R16-unexpected-network (70)",
+  "n_findings": 1
+ },
+ {
+  "id": "x01",
+  "label": "malicious",
+  "technique": "T1059.003",
+  "note": "env-var substring obfuscation",
+  "known_miss": true,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "x02",
+  "label": "malicious",
+  "technique": "T1127.001",
+  "note": "signed build tool runs an inline task",
+  "known_miss": true,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "x03",
+  "label": "malicious",
+  "technique": "T1059.007",
+  "note": "reverse shell inside signed node",
+  "known_miss": true,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ },
+ {
+  "id": "x04",
+  "label": "malicious",
+  "technique": "T1059.006",
+  "note": "reverse shell inside signed python",
+  "known_miss": true,
+  "score": 0,
+  "top": "-",
+  "n_findings": 0
+ }
+]
